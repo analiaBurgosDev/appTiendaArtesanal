@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Insumos - Tienda Artesanal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="insumos-page">
+  <main>
+    <h1>📦 Insumos</h1>
+
+    <section class="card">
+      <h2>Registro de Insumos</h2>
+
+      <label>Categoría
+        <select id="categoria">
+          <option value="">Seleccionar categoría</option>
+          <option value="materia prima">Materia Prima</option>
+          <option value="accesorios">Accesorios</option>
+          <option value="herramientas">Herramientas</option>
+        </select>
+      </label>
+
+      <label>Nombre
+        <input id="nombre" type="text" />
+      </label>
+
+      <label>Precio
+        <input id="precio" type="number" />
+      </label>
+
+      <label>Color
+        <input id="color" type="text" />
+      </label>
+
+      <button onclick="guardarInsumo()">Guardar</button>
+    </section>
+
+    <section class="card">
+      <h2>Listas de Insumos</h2>
+
+      <h3>Materia Prima</h3>
+      <ul id="lista-materia-prima"></ul>
+
+      <h3>Accesorios</h3>
+      <ul id="lista-accesorios"></ul>
+
+      <h3>Herramientas</h3>
+      <ul id="lista-herramientas"></ul>
+    </section>
+
+    <p class="center">
+      <button onclick="location.href='index.html'">⬅ Volver</button>
+    </p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

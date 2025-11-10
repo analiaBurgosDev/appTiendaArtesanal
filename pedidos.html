@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Pedidos - Tienda Artesanal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="pedidos-page">
+  <main>
+    <h1>🧾 Pedidos</h1>
+
+    <section class="card">
+      <h2>Registro de Pedido</h2>
+
+      <label>Fecha pedido
+        <input id="fecha-pedido" type="date" />
+      </label>
+
+      <label>Cliente
+        <input id="cliente" type="text" />
+      </label>
+
+      <label>Producto
+        <input id="producto-pedido" type="text" />
+      </label>
+
+      <label>Cantidad
+        <input id="cantidad" type="number" />
+      </label>
+
+      <label>Fecha de entrega
+        <input id="fecha-entrega" type="date" />
+      </label>
+
+      <label>Seña
+        <input id="seña" type="number" />
+      </label>
+
+      <label>Saldo
+        <input id="saldo" type="number" />
+      </label>
+
+      <label>Medidas
+        <input id="medidas" type="text" />
+      </label>
+
+      <label>Estado
+        <select id="estado">
+          <option value="Por empezar">Por empezar</option>
+          <option value="En proceso">En proceso</option>
+          <option value="Finalizado">Finalizado</option>
+        </select>
+      </label>
+
+      <label>Comentarios
+        <textarea id="comentarios"></textarea>
+      </label>
+
+      <button onclick="guardarPedido()">Guardar Pedido</button>
+    </section>
+
+    <section class="card">
+      <h2>Lista de Pedidos</h2>
+      <ul id="lista-pedidos"></ul>
+    </section>
+
+    <p class="center">
+      <button onclick="location.href='index.html'">⬅ Volver</button>
+    </p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

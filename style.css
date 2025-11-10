@@ -1,0 +1,90 @@
+:root{
+  --bg: #f7f6fb;
+  --card: #ffffff;
+  --primary: #c70949;
+  --accent: #ff8fa3;
+  --text: #333;
+  --danger: #e53935;
+  --radius: 14px;
+  --padding:16px;
+  --font-big:1.2rem;
+  --font-normal:1rem;
+}
+
+*{box-sizing:border-box;}
+body{
+  font-family: Arial, Helvetica, sans-serif;
+  background:var(--bg);
+  margin:0;
+  padding:18px;
+  color:var(--text);
+}
+
+h1{
+  text-align:center;
+  font-size:2rem;
+  margin-bottom:20px;
+  color:var(--primary);
+}
+
+.menu-principal button{
+  width:100%;
+  padding:18px;
+  font-size:1.4rem;
+  margin-bottom:15px;
+  border-radius:var(--radius);
+}
+
+/* --- inputs grandes --- */
+input, select, textarea{
+  width:100%;
+  padding:14px;
+  font-size:1.2rem;
+  border-radius:var(--radius);
+  border:1px solid #ccc;
+  margin-bottom:12px;
+}
+
+/* --- botones grandes --- */
+button{
+  width:100%;
+  padding:16px;
+  font-size:1.3rem;
+  border-radius:var(--radius);
+  border:none;
+  background:var(--primary);
+  color:#fff;
+  cursor:pointer;
+}
+
+button.danger{
+  background:var(--danger);
+}
+
+.card{
+  background:var(--card);
+  padding:20px;
+  border-radius:var(--radius);
+  margin-bottom:20px;
+  box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+ul li{
+  padding:14px;
+  font-size:1.2rem;
+  border-radius:var(--radius);
+  margin-bottom:10px;
+  background:#f0eaff;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+textarea{
+  height:90px;
+}
+
+.center{
+  text-align:center;
+  margin-top:20px;
+}
